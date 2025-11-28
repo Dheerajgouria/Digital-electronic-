@@ -16,7 +16,7 @@
   <lib desc="#TCL" name="7"/>
   <lib desc="#Base" name="8">
     <tool name="Text Tool">
-      <a name="text" val="Carry-out:  &#119862; &#119900; &#119906; &#119905; = &#119860;  ⁣ &#119861; + &#119861; &#119862; &#119894; &#119899; + &#119860; &#119862; &#119894; &#119899; C out ​  =AB+BC in ​  +AC in ​ "/>
+      <a name="text" val=" 7.⁠ ⁠Design and Verification of Subtractors – Half Subtractor &amp; Full Subtractor "/>
     </tool>
   </lib>
   <lib desc="#BFH-Praktika" name="9"/>
@@ -38,7 +38,7 @@
     <tool lib="8" name="Edit Tool"/>
     <tool lib="8" name="Wiring Tool"/>
     <tool lib="8" name="Text Tool">
-      <a name="text" val="Carry-out:  &#119862; &#119900; &#119906; &#119905; = &#119860;  ⁣ &#119861; + &#119861; &#119862; &#119894; &#119899; + &#119860; &#119862; &#119894; &#119899; C out ​  =AB+BC in ​  +AC in ​ "/>
+      <a name="text" val=" 7.⁠ ⁠Design and Verification of Subtractors – Half Subtractor &amp; Full Subtractor "/>
     </tool>
     <sep/>
     <tool lib="0" name="Pin"/>
@@ -126,17 +126,20 @@
     <comp lib="8" loc="(385,130)" name="Text">
       <a name="text" val="DIGITAL ELECTRONICS"/>
     </comp>
-    <comp lib="8" loc="(530,239)" name="Text">
+    <comp lib="8" loc="(530,235)" name="Text">
       <a name="text" val="1) Half Subtractor"/>
     </comp>
-    <comp lib="8" loc="(545,599)" name="Text">
+    <comp lib="8" loc="(545,595)" name="Text">
       <a name="text" val="2) Full Subtractor"/>
     </comp>
-    <comp lib="8" loc="(554,493)" name="Text">
+    <comp lib="8" loc="(550,490)" name="Text">
       <a name="text" val="Circuit Diagram of Half subtractor"/>
     </comp>
-    <comp lib="8" loc="(561,1210)" name="Text">
+    <comp lib="8" loc="(560,1210)" name="Text">
       <a name="text" val="Circuit Diagram of Full subtractor"/>
+    </comp>
+    <comp lib="8" loc="(588,179)" name="Text">
+      <a name="text" val=" 7.⁠ ⁠Design and Verification of Subtractors – Half Subtractor &amp; Full Subtractor "/>
     </comp>
     <wire from="(260,270)" to="(280,270)"/>
     <wire from="(260,310)" to="(290,310)"/>

@@ -16,7 +16,7 @@
   <lib desc="#TCL" name="7"/>
   <lib desc="#Base" name="8">
     <tool name="Text Tool">
-      <a name="text" val="4:1 Multiplexer (MUX) – Design &amp; Implementation"/>
+      <a name="text" val="10.⁠ ⁠Design and Verification of Flip-Flops – SR Flip-Flop &amp; JK Flip-Flop"/>
     </tool>
   </lib>
   <lib desc="#BFH-Praktika" name="9"/>
@@ -38,7 +38,7 @@
     <tool lib="8" name="Edit Tool"/>
     <tool lib="8" name="Wiring Tool"/>
     <tool lib="8" name="Text Tool">
-      <a name="text" val="4:1 Multiplexer (MUX) – Design &amp; Implementation"/>
+      <a name="text" val="10.⁠ ⁠Design and Verification of Flip-Flops – SR Flip-Flop &amp; JK Flip-Flop"/>
     </tool>
     <sep/>
     <tool lib="0" name="Pin"/>
@@ -113,20 +113,20 @@
     <comp lib="8" loc="(225,100)" name="Text">
       <a name="text" val="DHREEJ GOURIA"/>
     </comp>
-    <comp lib="8" loc="(311,296)" name="Text">
+    <comp lib="8" loc="(310,295)" name="Text">
       <a name="text" val="JK Flip-Flop"/>
     </comp>
-    <comp lib="8" loc="(314,472)" name="Text">
+    <comp lib="8" loc="(310,470)" name="Text">
       <a name="text" val="SR Flip-Flop"/>
+    </comp>
+    <comp lib="8" loc="(393,238)" name="Text">
+      <a name="text" val="10.⁠ ⁠Design and Verification of Flip-Flops – SR Flip-Flop &amp; JK Flip-Flop"/>
     </comp>
     <comp lib="8" loc="(425,55)" name="Text">
       <a name="text" val="BCA"/>
     </comp>
     <comp lib="8" loc="(430,75)" name="Text">
       <a name="text" val="DIGITAL ELECTRONICS"/>
-    </comp>
-    <comp lib="8" loc="(446,201)" name="Text">
-      <a name="text" val="⁠Design and Verification of Flip-Flops – SR Flip-Flop &amp; JK Flip-Flop"/>
     </comp>
     <wire from="(170,300)" to="(190,300)"/>
     <wire from="(170,350)" to="(200,350)"/>
